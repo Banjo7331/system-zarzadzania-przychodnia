@@ -122,3 +122,35 @@ Z nagrania `transkrypcja_zajecia_2026-11-14_oczyszczona.txt`. Prowadzący omawia
 - **Diagram klas** na podstawie wymagań — z informacjami potrzebnymi do realizacji przypadków użycia. Czego brakuje w wymaganiach — dopisać, co źle sformułowane — poprawić.
 - Omówienie za tydzień–dwa. Później będzie drugi diagram klas z rozszerzeniami.
 - Później: diagram aktywności do scenariusza — przy tej okazji poprawić scenariusz (i diagram przypadków użycia).
+
+---
+
+# Uwagi prowadzącego — zajęcia 28.11.2026 (omówienie diagramów klas)
+
+Z nagrania `transkrypcja_zajecia_2026-11-28_surowa.txt` (jakość słaba, część wypowiedzi nieczytelna). Omawiany był diagram w wersji Pawła (z klasą *Placówka*).
+
+## Uwagi do naszego diagramu klas
+
+- **Placówka** — jest jedna, więc to typowy singleton. Usunąć wszystkie jej asocjacje; może zostać jako niepowiązana klasa z informacjami o placówce (albo wylecieć). Gabinety oczywiście są w placówce, ale interesuje nas powiązanie gabinetu z wizytą / zabiegiem.
+- **Kompozycja Placówka ◆ Gabinet** odpada razem z asocjacjami — „są inne miejsca na pewno” (u nas: Lekarz ◆ Dyżur).
+- **Gabinet** powinien być powiązany z **wizytą zabiegową** (zabieg odbywa się w gabinecie), nie tylko ze stacjonarną.
+- **Dokument medyczny** — czego dotyczy? Czy może nie dotyczyć wizyty? „Skierowanie bez wizyty — na podstawie czego?” Zastanowić się, czy dokument naprawdę może powstać bez wizyty.
+- **Opinia** — wystawić ją może tylko pacjent tej wizyty, więc wystarczy powiązanie z wizytą.
+- **Metody klasowe** — mają być potrzebne, a nie sztuczne (`znajdzNajlepszegoLekarza` ✗). Dobra metoda klasowa to taka, która wymaga dostępu do ekstensji, np. *znajdź lekarzy* świadczących daną usługę (filtrowanie wszystkich lekarzy).
+- **Atrybut opcjonalny** = może **nigdy** nie mieć wartości (np. tytuł naukowy). Atrybut, który na początku jest nieznany, ale kiedyś będzie wypełniony (np. **rozpoznanie** w konsultacji), **nie jest** opcjonalny — po prostu nie ma jeszcze wartości.
+- **Wpis na listę oczekujących** — nie musi być osobną klasą: to powiązanie pacjenta z lekarzem, więc **asocjacja z klasą asocjacji** (obiekty nie istnieją niezależnie od pacjenta i lekarza).
+- **Klasy abstrakcyjne** — jeśli podział jest kompletny (przy wielu aspektach: wszystkie kompletne), nadklasa musi być abstrakcyjna: **Pracownik, Dokument medyczny, Wizyta** (Osoba już była).
+- **Czytelność:** podklasy węższe (zawijać długie nazwy metod), minimum przecięć, **nazwy przy wszystkich asocjacjach**.
+- U nas klas jest dużo — „w poprzednim projekcie [przychodnia] jest więcej i tam bym raczej szukał ograniczenia”.
+- Każda zmiana w diagramie → od razu zmiana w wymaganiach.
+
+## Uwagi ogólne (z omówienia innych zespołów)
+
+- Podklasy nazywamy **rzeczownikowo** (*Alert pilny*, nie *Pilny*) — nazwa ma mówić, czym jest obiekt, bez patrzenia na nadklasę.
+- Atrybuty małymi literami, klasy wielką.
+- Przy każdym aspekcie dziedziczenia podać **rozłączne/nierozłączne** — także przy dynamicznym.
+- Atrybut typu „czy …” (tak/nie) **nie może** być opcjonalny — zawsze ma wartość. Opcjonalny to nie to samo co „wartość 0/null”.
+- Stan chwilowy (np. „lekarz dyżurny”) modelujemy **asocjacją z klasą Dyżur**, a nie podklasą osoby.
+- Romb kompozycji zawsze po stronie **całości**, a liczność całości to 1.
+- Nazwa asocjacji ma dokładnie opisywać związek (np. „pacjent wykonuje pomiar” jest złe, jeśli pomiar może utworzyć urządzenie).
+- Eksport w dobrej rozdzielczości.
