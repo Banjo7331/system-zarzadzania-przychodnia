@@ -1,0 +1,312 @@
+...przy operacji.
+Zamówienie części. Dlaczego zamówienie części jest na jedną część?
+Tutaj.
+Na jeden rodzaj części.
+Zwykle jest tak, że jak zamówiamy części, to w tym zamówieniu mamy wiele pozycji.
+Każda pozycja jest na jakiś rodzaj części, a w ten sposób to będziemy oddzielnie każde zamówienie spojrzeć na rzecz w danej części.
+Jeśli producent produkuje wiele rodzajów części, które chcemy wprowadzić, no to byłoby to raczej dziwne, jakbyśmy na każdą część tworzyli oddzielne zamówienie.
+No i w tej sytuacji to nie będzie asociacją, to jest kazał asociacji, ale już mamy asociację, kazał asociacją, więc nie musimy...
+Po prostu zamówienie to nie zamówienie, które można obejmować wiele części.
+Co innego zapotrzebowanie, bo tutaj zapotrzebowanie może być oddzielnie na każdą część. Potrzebujemy to, to, to i to.
+Tak, to, to i to.
+Tak, to, to jest jedna sytuacja, ale co innego jeżeli zamawiamy.
+Na zewnątrz.
+Pozycja usługi.
+Czy to jest informacja, która istnieje niezależnie, to powinna być asociacja z klasą asociacji?
+Tak, jak przydział, czy wykorzystanie części.
+Nie, ona istnieje, rozumiem, że jest naprawdę istnieje.
+To jest jakby wykonana usługa w ramach naprawy.
+To jest mechanika.
+Mamy mechanika, który uczestniczy w wykonaniu naprawy.
+To jest przydział mechanika. To dlaczego ten przydział mechanika, on nie jest związany z usługami?
+A, bo w ten sposób.
+To znaczy mamy zlecenie i to zlecenie obejmuje jakieś usługi, tak?
+Od razu już tworząc zlecenie.
+To jest pierwszy raz.
+Czy tworzone zlecenie naprawdę od razu sadziera pozycje, czy też pozycje są wprowadzane?
+Czy są wprowadzone w trakcie mechanika?
+No, no to w takim razie, czy to nie powinno być?
+Po pierwsze, ja zaraz tym przydzielonym mechanikiem, przydział.
+No mogło być tak, tylko, że to wtedy będzie jeden z tych tutaj przydzielonych, a w ramach tego przydziału moglibyśmy wskazać, co było robione.
+To znaczy, co było robione, co ten przydzielony mechanik zrobił w ramach tego zlecenia?
+Może tak konkretnie, jak to było.
+A jakby było tak jak teraz, no to by była pozycja osobi, ponieważ w tym razie zleceniem i mechanikiem, no to byłoby to też klasa asociacji.
+Czy są tutaj informacje o elementach początkowych, wartościach początkowych?
+Czy są tutaj informacje o elementach początkowych, wartościach początkowych?
+Docelna prawa jest tak, że zarejestrowany początkowy?
+Tak.
+Liktor przekracowanych godzin w przedziale mechanika jest zero.
+To jest w ramach trzech pras, to tyle.
+Data przyjęcia w sumie, że powinna mieć wartość początkową?
+To jest ustawiona przez właśnie właściciela warsztatu, którego tu nie ma ogólnie na tym diagramie, bo on taką prawdę ma tylko dwie, właśnie chciałem się zapytać o to, bo on ma dwie funkcjonalności właściciela warsztatu.
+Nie ma, nie miałby tak określonych akrybutów innych niż osoba zwykła i on tylko może w systemie obliczać premie i ustalać marze.
+Ale będą informacje przechowywane o właścicielu, jego imienia, nazwisko i tak dalej w systemie, czy on będzie tylko taka rola użytkownika w systemie, że ktoś będzie mógł się zalogować jako właściciel, ale w systemie nie będziemy przechowywać jego imienia, nazwiska i tak dalej.
+Tak dalej.
+No to jeszcze, no to ma wszystko jakby różnicy.
+Nie, nie potrzebują nim.
+Więc jeżeli to będzie jako rola, jako użytkownik, to nie potrzebna jest klasa.
+Natomiast jeżeli będziemy przechowywać w systemie w ramach o tej osobie, jako o osobie dane osobowe, to wtedy pojawi się właściciel.
+No to raczej raczej nie.
+Tak to by była jakby...
+Więc ta perspektywa użytkowników i nie jest tą sama z klasami, bo użytkownik to jest...
+No właśnie dlatego, że w tym już nie mamy.
+Coś zewnątrz to są kogo systemu.
+Jeśli pamiętamy, przetwarzamy dane użytkownika, to znajdzie się odpowiednia informacja gdzieś w jakiejś klasie.
+Natomiast jeżeli to jest tylko rola, to nie musi być tutaj tej informacji.
+To technicznie wprowadzimy informacje o rolach i loginach i tak dalej.
+To będzie potrzebne, ale w każdym systemie jest potrzebne, więc uważam, że nie ma sensu wprowadzenia takiej klasy właśnie technicznej na tym etapie.
+Właśnie tym założę.
+I on ustawia marżę globalną jakby na...
+Co z tymi liczynościami, bo one jakoś tak przyciekły.
+I to jeżeli też one są do całej naprawdę ciężkie.
+A wartość...
+No i właśnie pytałem o tę marżę.
+Marża tutaj jakby miała ustalną wartość.
+To ona by była zarówno wartością początkową, jak i też wartością dla nich.
+A może tylko wartością początkową?
+A wartości daniczne.
+Czy są gdzieś tutaj?
+Czy na chroniku przy dzielonej bylu prawej?
+To jest tak, jakby...
+Takie tu widać.
+To jest wstrzymań włączanym do socjaty.
+I to trzeba gdzieś tutaj wprowadzić.
+Po to, żeby można było ewentualnie zmienić te liczby.
+I w przyszłości ustalić np. inną wartość.
+Nie trzech, tylko dwóch, czterech, pięciu.
+W tej chwili to jest na stałe.
+To znaczy do cała to ma być na stałe w sumie...
+Dlaczego ma być na stałe?
+A zmieni się nasz model firmy i będziemy chcieć wprowadzić coś innego.
+To znaczy, że tutaj...
+Ta trzy wartości...
+Dlaczego to jest na stałe?
+No ale nie ma potrzeby, żeby to było na stałe.
+To może zaistnieć potrzeba zmiany.
+A zmiana wymagałaby zmiany tutaj tej liczybności...
+No na sztywno to ta zmiana wymagałaby zmiany w implementacji.
+A po co to robić?
+Planujemy tak system, żeby można było wprowadzić zmianę w ramach pewnej konfiguracji.
+No przydałoby się więcej tych informacji o charakterystach wartości granicznych.
+Masz coś doskonale...
+Kto jest z rok produkcji?
+A co z rokiem produkcji?
+Nie może być mniejszy...
+No ale to jest ograniczenie takie naturalne.
+Tutaj będziemy wbrać systemu bieżący rok.
+Przecież to nie jest wartość, która została na raz na zawsze.
+Tylko czas ciągle biegnie, więc to nie jest wartość graniczna.
+Coś innego trzeba tutaj pomyśleć.
+Coś innego trzeba tutaj pomyśleć.
+No i jak zamawiamy, że musi być co najmniej jedna część, to jest całkiem...
+To jest związane ze samym zamówieniem, własnością zamówienia.
+Nie możemy otworzyć zamówienia.
+Albo zatwierdzić tego zamówienia, wysłać, jeżeli tam nic nie ma w zamówieniu.
+Pensja podstawowa, ona jest wartością indywidualną.
+Musiałyby być jakieś limity tych pensji.
+Minimalne, maksymalne.
+To wtedy byłyby wartości graniczne.
+Coś trzeba tutaj jeszcze pomyśleć.
+A informacje pochodne.
+To cena z marżą.
+Tutaj jest całkowity koszt.
+Mamy prawie wyliczaną, ale to nie jest informacja pochodna, bo są algorytmy,
+więc nie można tego zapłaczać w butu.
+No to są dosyć proste rzeczy.
+Może coś jeszcze wyjdzie.
+Czy jakieś pytania mają Panowie?
+Co się to zmieniło?
+Co się zmieniło?
+Już mówię.
+Dąkmy do aktualizacji wyjazdu.
+Przede wszystkim poprawy kierarki klas.
+To, że u mnie to, że zmiana klasy książki na klasę pozycja.
+I dodanie od klas książkę, podręcznik, czasopismo.
+W dodatkowo tam parę aktualizacji relacja.
+Przepraszam.
+Dziękuję.
+W kierunku dzielczenia publiczowników tutaj jest notacji niełącznej.
+Na to zwracałem uwagę.
+Chciałabym, że jest taka jak była.
+Brakuje informacji o dzielczeniu na każdym poziomie dzielczenia.
+I to jest duży problem.
+Bo nie wiadomo, że rzeczywiście to jest dzielczenie, które jest interesujące dla nas.
+To znaczy dzielczenie niecydialne.
+Dlaczego kierownik biblioteki jest bibliotekarzem?
+Kierownik biblioteki musi być bibliotekarzem?
+Bo to jest na sztywno ustalone.
+Ja bym powiedział, że on jest pracownikiem pewnego rodzaju.
+Może pełnić też funkcję bibliotekarza.
+I tutaj mogłoby być, że nierozłączne.
+Ale dlaczego ustalać, że kierownik biblioteki jest bibliotekarzem?
+No chyba, że takie są wymagania, że jeden z pracowników będący bibliotekarzem
+Zostaje albo może zostać kierownikiem biblioteki.
+Bo wtedy...
+To musiałyby być tak napisane wymagania.
+Jeżeli nie ma takiej informacji, to wtedy...
+Byłoby na tej podstawie trudno wywnioskować, czy jest dobrze, czy też nie.
+Dziagram nie jest zbyt czytelny.
+Asocjacje, niektóre są narysowane w sposób inny, niż taki jaki proponowałem.
+To znaczy, żeby to nie były linie takie na skos.
+Chciałem, żeby to były linie, które prowadzą albo w poziomie, albo w ionie.
+Czyli złamane pod kątem prostym.
+Więc kara...
+Nie wiadomo czego dotyczy.
+Jest wracana z wypożyczeniem, ale nie wiadomo za co.
+Dlaczego o tym tak mówię?
+Dlatego, że wypożyczenie może obejmować wiele egzemplarzy.
+Jeżeli wypożyczenie obejmuje wiele egzemplarzy, to kara może być nałożona na jeden z tych egzemplarzy, które zostały wypożyczone.
+A w tej chwili wiemy, na który.
+Możliwe, że kara jest zbiorcza, na więcej niż jeden egzemplarzy.
+Więc teraz to nie daje możliwości weryfikacji, czy kara została nałożona i czy zostałoby ekscytowana, na co została nałożona i czy...
+Czy to, jak gdybyśmy chcieli to sprawdzić, to tego się nie da zrobić.
+Wypożyczenie obejmuje wiele egzemplarzy, ale rezerwacja jednego egzemplarza, ale po co to jest opcjonalnie?
+Dlaczego mamy na rezerwację możliwości założenia, która nie jest związana z żadnym egzemplarzem?
+To na co jest ta rezerwacja?
+Mogło by być tak, że rezerwacja obejmuje pewną pozycję, ale nie konkretny egzemplarz.
+Czyli chcemy zarezerwować jakąś książkę o pewnym tytule, ale może nie być rezerwowany egzemplarz.
+Chociaż w większości przypadków to rezerwacja dotyczy pewnego egzemplarza.
+Chodzi o to, żeby ten egzemplarz konkretny nie był wydany.
+Bo inaczej to musielibyśmy dbać o to, żeby wszystkie egzemplarze były weryfikowane, czy czasem nie ma jakiejś rezerwacji.
+Bo może być więcej niż jedna rezerwacja, ale wtedy zarządzanie jest trudniejsze.
+Jeżeli rezerwacja nie jest związana z konkretnym egzemplarzem, tylko jeżeli rezerwacja jest odpowiada z pozycją.
+Ale to też jest możliwe.
+Teraz to mnie zastanawia, dlaczego to jest 0,1.
+Po co są identyfikatory?
+Na przykład pozycji, idę rezerwacji, idę użytkownika?
+Czy one opisują użytkownika?
+Idę użytkownika, opisuję użytkownika.
+Czy ta informacja będzie na przykład ma ogłady wyświecona przed użytkownika jaki ma identyfikator?
+To jeżeli to ma charakter techniczny, takie informacje z tego modelu usuwamy.
+Zakładamy, że każdy obiekt ma swoją tożsamość.
+Ale ta tożsamość będzie reprezentowana poprzez albo referencje, albo poprzez identyfikator.
+Wtedy, kiedy będziemy określali informacje o służące do powiązań.
+To wtedy będziemy, jeżeli będziemy wiązać za pomocą identyfikatorów, no to rzeczywiście identyfikatory będą,
+w koniecznym ich dodanie jako pola.
+Kieranki pozycji tutaj w podnasach, podleczniki, czasopismo.
+Tutaj trochę chyba za mało szczegółów, na przykład odnośnie częstotliwości.
+Jakieś przydałyby się może ograniczenia albo komentarze.
+Chodzi mi o to, że ten diagram nie ma żadnych ograniczeń, żadnych komentarzy.
+Na przykład właśnie kierarki pozycji, ale może gdzieś indziej też.
+Administrator jako klasa tutaj, no może zostać, ale zasadniczo wystarczyłaby rola pracownika,
+która umożliwiałaby wskazanie, że pewien pracownik jest administratorem.
+Bo mamy metodzy, które tak naprawdę nie służą do powiązania tego administratora z nich.
+To są metody, nie powinny być w tej klasie administratora.
+Bo to znaczy, na przykład zarządzają użytkownikami.
+Nie trzeba powiedzieć, że to jest administratorze.
+To są poza tym metody takie bardzo ogólne.
+Więc jeżeli chodzi o modyfikację danych, jak i użytkownika, to modyfikacja jest realizowana na obiekcie wskazanym użytkownikiem.
+To powinna być metodą właśnie tam.
+A logowanie to nie jest operacja, która dotyczy pewnego użytkownika wskazanego.
+Bo logowanie ma za zadanie, chyba że to jest weryfikacja, ale logowanie to jest operacja, w której podajemy login i hasło.
+Na podstawie loginu i hasła odszukujemy tego użytkownika i potem jeżeli hasło jest prawidłowe, to możemy nadać odpowiednie uprawnienia tej sesji.
+Czyli to nie jest skierowane do pewnego konkretnego użytkownika, bo musimy odszukać.
+Metody, niektóre będą metodami klasowymi, a tutaj nie widać różnic, pomiędzy metodami klasowymi, a metodami obiektowymi.
+Nie są zaznaczone te metody, które są klasowe.
+Przede wszystkim nie widzę tutaj ciekawego dziedziczenia.
+Druga sprawa, nie widzę asocjacji z klasu asocjacji.
+Nie są zaznaczone metody klasowe.
+Brakuje informacji, które umożliwiają wykorzystanie innego rodzaju atrybutów niż prostych.
+Wszystkie atrybuty są proste, nie ma żadnych atrybutów różnego rodzaju.
+Ja specjalnie nie widzę różnicy pomiędzy tym, co jest tu, a tym, jak było wcześniej.
+W sensie jakościowy.
+A na następne zajęcia trzeba będzie przygotować już kolejną rzecz.
+Zaraz o tym powiem.
+Czy ma Panie pytania?
+Jeszcze chciałbym zapytać, czy to by było nie tak, co jak klasa?
+No, ta klasa, te metody, które ma, to nie powinno być w tej klasie.
+Skoro będzie pusta, to po co ta klasa?
+Nie dostarczyłby jakiś atrybut, właśnie pracownik na przykład z informacją o tym,
+czy pewien pracownik ma funkcję, a by jest pewnie rola administratora.
+Po prostu jest dodatkowa klasa, która ona mogłaby być, tylko że zależałoby mi raczej na tym,
+żeby inne klasy miały cechy określone dokładniej.
+A ta klasa administrator to jest taką klasą bardzo często techniczną.
+Czy limit wypożyczeń jest ustalany oddzielny dla każdego czytelnika?
+Jest inny?
+Czyli Pan ma na przykład pięć, a ktoś inny ma trzy pozycje, które może wypożyczyć?
+Nie. Znaczy nie o to chodziło.
+Chodziło o to, ile już jest ksiąbek wypożyczonych, ile można dalej wypożyczyć.
+Jeżeli to jest informacja o tym, ile ktoś ma jeszcze możliwych ksiąbek do wypożyczenia,
+to powinna to być informacja o charakterze pochodnym.
+Jeżeli limit wypożyczenia określa, ile może być wypożyczonych jest na sześć ksiąbek
+i on jest wspólny, to powinno być widać, że jest to informacja wspólna.
+U tych widzi jest to informacja indywidualna.
+Na następne zajęcia chciałbym, żeby przygotowali Panowie analizę dynamiczną w całości.
+To znaczy po jednym diagramie stanu na osobę, po jednym diagramie aktywności do przypadku użycia,
+który został opracowany za pomocą scenariusza.
+I po jednym diagramie sekwencji, który powinien być związany z tym scenariuszem.
+Na koniec należy określić wnioski, które wynikają z tych informacji wspólnie,
+czyli będą to głównie metody.
+I te metody, bądź zmienione, bądź dodane, powinny być widoczne w taki sposób,
+żeby można było łatwo je zauważyć.
+Czyli na przykład kolorem, pogrubieniem jakoś tak.
+I powinno to być też opisane.
+Jakie są wnioski, które zostały opracowane na podstawie tych właśnie diagramów.
+To nie będą całościowe wnioski, bo nie bierzemy podwagę wszystkich obiektów,
+wszystkie operacje nie są przedmiotem naszej analizy.
+Ale to, co z tych rzeczy zostanie zrealizowane, uda wyciągnąć.
+Proszę napisać i potem narysować, przygotować diagram na zakończenie analizy dynamicznej.
+Niektóre diagramy stanu będą prostsze dużo niż inne, no to trudno.
+Natomiast jeśli chodzi o przypadki użycia, to proponuję, żeby nie były one bardzo skomplikowane.
+Znaczy, jeżeli ktoś już zrobił jakieś przypadek użycia, na przykład scenariusz jest złożony.
+Na przykład typu taki zarządzaj, gdzie mamy dodawanie, usuwanie, modifikacje.
+No to może warto by było napisać scenariusz do innego przypadku użycia, żeby to było coś prostszego.
+Bo inaczej to diagramy z sekwencji przede wszystkim będą bardziej złożone.
+Tam łatwiej, no jak coś jest trudniejsze, to łatwiej jest po prostu to zrobić nie tak jak powinno być.
+Nie ma, nie chodzi mi o to, żeby to było dużo pracy.
+Tylko żeby, więc raczej tutaj nie wskazywałbym bardziej złożonych przypadków użycia, ale jeżeli już został opracowany scenariusz i chcą Panowie to go dalej wykorzystać, to oczywiście może być.
+Można zacząć też już, jeżeli będą mieć Państwo wolne moce przerwowe, myśleć nad decyzjami projektowymi.
+Bo te decyzje projektowe będą bardzo prostochłonne.
+W decyzjach projektowych trzeba będzie opisać te decyzje tekstowo.
+Trzeba będzie je wszystkie umieścić na diagramie class w podsumowującym decyzje projektowe.
+Ten diagram powinien być, powinien zabierać dodatkowo szczegóły takie jak dostępność typy.
+Oprócz tego, że takie konstrukcje powinny być na nim, które są możliwe do implementacji w wybranym języku.
+A poza tym trzeba jeszcze umieścić definicję class odnośnie tych decyzji projektowych, które zostały podjęte, albo całościowo.
+To trzeba zrobić generując z programu visual paradigm diagram class, generując kod diagramu class.
+Tylko, że wtedy trzeba byłoby komentarze umieścić przy tych miejscach, z których odnoszą się jakieś decyzje projektowe.
+Natomiast jakby to było robione po kawałku, no to przy decyzjach projektowych, do tych decyzji projektowych powinny być zilustrowane fragmentami kodu i ich sposoby realizacji.
+Kod, fragmenty kodu nie chodzi tutaj o kod, który potem uruchomimy.
+Bo na przykład metody biznesowe, to te metody nie będą miały kodu, tylko metody, chciałbym żeby były przynajmniej w pseudo-kodzie takie, w tych decyzjach projektowych, które będą potrzebne z punktu widzenia zapewnienia jakiejś własności.
+Na przykład własności, czy to jest agregacją, albo jeżeli metoda jakaś jest potrzebna do zarządzania egitencją, no to wtedy te metody powinny być przynajmniej w pseudo-kodzie pomieszczone.
+Ale szczegóły jeszcze o tym nie mówiłem na naszych spotkaniach, szczegóły powiem na kolejne spotkanie spotkane.
+Czy jakieś pytania mają panowie?
+Sprawdzę obecność.
+Kiedy następny zjazd, kiedy?
+Wstecznia.
+Czy to jest?
+28 dni, tak.
+W czasie są święte, ale
+jest duża przerwa.
+Wszystkie prawa zastrzeżone.
+Michał Andrzej, Antoni Brombała, Filipe Słuchiewicz, Damian Wielewski, Maciej Mielacki, Bartosz Wielki, Paweł Wielki, Natalia Garza, Krystian Wodowski, Bartosz Kaczmarek,
+Dawid Kacznia, Adam Kliś, Ado Janko, Mateusz Kosicki, Marcin Króf, Jako Kuczyński, Szymon Lachor, Michał Łopol, Aleksander Łukasiewicz, Krzysztof Szelazek i to wszyscy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Dziękujemy.
+Musisz się zdrzemnąć.
+No spoko.
+Ja sobie jakoś kanatka pójdę chyba, chodzę, bo nie mam dojrzenia.
+A co nie, dojrę?
+Jakieś pytania?
+Bo jak druga sesjum jednak nawet się zrobiła?
